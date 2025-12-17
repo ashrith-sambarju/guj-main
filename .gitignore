@@ -1,0 +1,19 @@
+# Environments
+venv/
+
+# Large Data Folders
+data/
+outputs/
+
+# Large Model/Data Files
+*.pkl
+*.pt
+*.csv
+
+# Python Cache
+__pycache__/
+*/__pycache__/
+
+# Environment Variables & OS Files
+.env
+.DS_Store
